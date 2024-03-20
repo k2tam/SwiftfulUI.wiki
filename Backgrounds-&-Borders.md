@@ -4,7 +4,7 @@ Add a color background to a View
 
 ```
 Text("Hello, world!")
-     .withBackground(color: isActive ? .red : .blue, cornerRadius: 10)
+     .withBackground(color: .blue, cornerRadius: 10)
 ```
 ## .withBorder
 
