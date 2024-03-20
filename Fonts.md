@@ -11,6 +11,6 @@ Optionally customize the lineLimit
 
 ```
 Text("Hello, world.")
-     .withFont(font: .headline, color: .red, lineLimit: 3, minimumScaleFactor: 0.7)
+     .withFont(font: .headline, color: .red, lineLimit: 3)
 ```
 
